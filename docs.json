@@ -61,7 +61,7 @@
     },
     {
       "source": "/cron",
-      "destination": "/simpleclaw/cron-jobs"
+      "destination": "/simpleclaw/automation/cron-jobs"
     },
     {
       "source": "/minimax",
@@ -265,15 +265,15 @@
     },
     {
       "source": "/clawd",
-      "destination": "/simpleclaw/start/simpleclaw"
+      "destination": "/simpleclaw/start/openclaw"
     },
     {
       "source": "/start/clawd",
-      "destination": "/simpleclaw/start/simpleclaw"
+      "destination": "/simpleclaw/start/openclaw"
     },
     {
       "source": "/start/clawd/",
-      "destination": "/simpleclaw/start/simpleclaw"
+      "destination": "/simpleclaw/start/openclaw"
     },
     {
       "source": "/start/pairing",
@@ -421,11 +421,11 @@
     },
     {
       "source": "/model",
-      "destination": "/simpleclaw/models"
+      "destination": "/simpleclaw/concepts/models"
     },
     {
       "source": "/model/",
-      "destination": "/simpleclaw/models"
+      "destination": "/simpleclaw/concepts/models"
     },
     {
       "source": "/models",
@@ -752,7 +752,7 @@
               {
                 "group": "Guides",
                 "pages": [
-                  "simpleclaw/start/simpleclaw"
+                  "simpleclaw/start/openclaw"
                 ]
               }
             ]
